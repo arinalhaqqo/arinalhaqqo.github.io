@@ -1,6 +1,6 @@
 /* Mengatur tampilan halaman & menambahkan foto sebagai background */
 body {
-  background-color: lightgray;
+  background-color: yellow;
   background-image: url("https://placehold.co");
   background-size: cover;
   font-family: Arial;
