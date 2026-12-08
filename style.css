@@ -1,0 +1,46 @@
+/* Mengatur tampilan halaman & menambahkan foto sebagai background */
+body {
+  background-color: lightgray;
+  background-image: url("https://placehold.co");
+  background-size: cover;
+  font-family: Arial;
+  margin: 20px;
+  padding: 10px;
+}
+
+h1 {
+  color: darkblue;
+  text-align: center;
+  font-size: 32px;
+}
+
+h2 {
+  color: darkblue;
+  font-size: 20px;
+}
+
+p {
+  color: gray;
+  font-size: 18px;
+}
+
+/* Mengatur tampilan jika ada tag <img> di HTML (Bagian 3.5 modul) */
+img {
+  width: 200px;
+  height: 200px;
+  border: 2px solid darkblue;
+  margin: 10px;
+}
+
+input {
+  padding: 10px;
+  margin: 5px;
+  border: 1px solid black;
+}
+
+button {
+  background-color: darkblue;
+  color: white;
+  padding: 10px;
+  font-weight: bold;
+}
